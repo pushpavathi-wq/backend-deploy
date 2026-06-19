@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+metadata: 
+  name: backend
+  namespace: expense
+
+spec: 
+  selector: 
+    app: backend 
+    project: expense 
+
+  ports:
+  - protocol: tcp
+    port: 8080 
+    targetPort: 8080  
+

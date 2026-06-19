@@ -1,0 +1,5 @@
+configmap:
+  db_host: 
+deployment:
+  imageURL: 
+  version: IMAGE_VERSION
